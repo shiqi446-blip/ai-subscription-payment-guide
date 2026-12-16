@@ -31,6 +31,8 @@ description: OpenRouter 先买额度（credits）后按调用量扣，官方收�
 4. 用卡：填卡号、有效期、CVV 和账单地址，**只提交一次**。
 5. 回 Credits 页确认额度到账。扣了钱但额度没到的，拿收据联系 OpenRouter 客服。
 
+**用 USDT 一次性充值**：持有 TRON 网络 USDT 的用户也可通过第三方服务 [ROZO](https://checkout.rozo.ai/blog/pay-openrouter-with-usdt-trc20) 充值。付款前核对网络、总费用和预计到账额度，完成后回到 OpenRouter 的 Credits 页面确认余额。无需提供 API Key。
+
 ## 付款失败的常见原因
 
 | 现象 | 常见原因 |
